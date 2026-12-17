@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+h2 {
+  color: aqua;
+  text-align: center;
+}
+
+h3{
+  color: darkgreen;
+  text-align: left;
+}
+main{
+  color: teal;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  padding: 20px;
+}
+footer {
+  margin-top: 20px;
+  background-color: aqua;
+  color:black ;
+  padding: 20px;
+  
+}
+table {
+  tr:nth-child(even) {
+    background-color: lightgrey
+
+  }
+  th {
+    background-color: black;
+    color: white;
+}
+}
+form {
+  label {
+    display: inline-block;
+  }
+  input {
+    border: 1px solid lightgreen;
+  }
+}
+
+.hobbies {
+  color:teal;
+  text-align: left;
+}
+.navlinks {
+  background-color: Honeydew;
+  padding: 10px;
+}
+.navlinks ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: right;
+  gap: 20px;
+}
+.navlinks a {
+  text-decoration: none;
+  color: orchid;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.navlinks a:hover {
+  color: limegreen;
+}
+.quote {
+  font-style: italic;
+  background-color:aqua ;
+  padding: 20px;
+  color: darkslategray;
+  text-align: center;
+  margin-top: 20px;
+  height: 150px;
+  width: 60%;
+  border-radius: 75px;
+  font-size: 16px;
+}
+
+#contact-info {
+  color: indigo;
+  text-align: left;
+}
+
+

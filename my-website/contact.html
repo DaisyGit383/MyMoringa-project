@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Daisy Chepkoech</h1>
+        <nav class="navlinks">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    </header> 
+    <main>  
+    <section>
+        <h2>Get in touch</h2>
+        <p>You can contact me via email at daisy@example.com or by filling out the form above.</p>
+        <form action="mailto:daisy@example.com" method="post">
+            <label for="name">Name:</label><input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label><input type="email" id="email" name="email" required><br><br>
+            <label for=""male">Male</label><input type="radio" id="male" name="gender" value="male">
+            <label for="female">Female</label><input type="radio" id="female" name="gender" value="female"><br><br>
+            <label for="subject">Subject:</label>
+            <select id="subject" name="subject" required>
+                <option value = "">Please select a subject</option>
+                <option value = "General Inquiry">General Inquiry</option>
+                <option value = "Feedback">Feedback</option>
+                <option value = "Support">Support</option>
+                <option value = "Professional Networking">Professional Networking</option>
+                <option value = "Other">Other</option>
+            </select>
+            <br><br>
+            <label for="message">Message:</label><br><textarea id="message" name="message"></textarea>
+            <br><br><input type="submit" value="Submit">
+        </form>
+    </section>
+    <section>
+        <div id="contact-info">
+        <h2>you can also reach me via:</h2>
+        <address>
+            <a href="mailto:daisy@example.com">Contact Me via Email</a>
+        </adress>
+        </div>
+    </section>
+    </main>
+    <br></br>
+    <section>
+        <time>
+            Last updated: <date>2026-12-15</date>
+        </time>
+    </section>
+    <footer>
+        <p>&copy; @2026 Daisy Chepkoech. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
